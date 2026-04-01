@@ -3,7 +3,7 @@ These machines are simple enough anyone can build and replicate this! it does no
 
 Just a sample of things to come. We've finished most videos for the Mark 1 prototype. Just need to make CAD models and do some fine tuning & balancing. and Data (it's hard getting internet out here). This is a free open source & open-access STEM: Science and Engineering project on GitHub.com/TeslaTurbines.
 
-There are many other channels that strictly focus on this Tesla we will highlight them! This is just to show what's possible.
+There are many other channels that strictly focus on this Tesla Technology - we will be highlight them! I've made lists and bookmarks for over a decade and a half it just took me a long time to actually build one. This is just to show what's possible, if you put your mind to it and make the effort.
 
 # Future of Project
 Goal: is to approach the theoretical Carnot Efficiency for heat engines. A well-designed and built Tesla turbine should surpass A Sterling engine in Efficient: power out to fuel energy in. With a much higher end design machine to tight tolerance with sources of friction and losses addressed. For a single turbine or dual coupled turbine. The main advantage compared to other heat engines like a Stirling hot air engines, or internal combustion is lack of any reciprocating parts there's only a single moving rotor. The only friction is due to high velocity steam impinging on the housing and drag within the pipe work. Also the change of direction as the steam exits the Central discs perhaps we could drill those holes slanted or diagonal to help the steam more easily flow? There are many possible improvements to the design.
